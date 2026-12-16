@@ -19,7 +19,7 @@ Abrí `index.html` con conexión a internet (Phaser 3 se carga desde jsDelivr) o
 
 ## Estado real de desarrollo
 
-Funciona: partido arcade 11 contra 11 con movimiento, posesión, pase apuntado, efecto de balón, tiro, sprint con resistencia, regate, robo, Flow/cámara lenta, rivales con movimiento y ataques básicos, reloj, marcador, final de partido, resultados, tabla, plantilla, mercado básico, ojeadores instantáneos y guardado local.
+Funciona: partido arcade 11 contra 11 con movimiento, posesión, pase apuntado, efecto de balón, tiro, sprint con resistencia, regate, robo, Flow/cámara lenta, rivales con movimiento y ataques básicos, reloj, marcador, final de partido, resultados, tabla, plantilla, registro básico de ofertas y de países para ojeo, y guardado local. Los fichajes todavía no se aplican a la plantilla y el ojeo no genera futbolistas.
 
 En desarrollo / aún no implementado: sustituciones durante el partido; selección manual exacta de receptor; reglas completas de fútbol (saques, fueras, faltas, prórroga); torneos completos y eliminatorias; negociación/contratos; IA táctica profunda; animaciones y sprites ilustrados; compatibilidad offline/PWA. El mercado y el ojeo actuales son sistemas básicos, no simulaciones completas.
 
