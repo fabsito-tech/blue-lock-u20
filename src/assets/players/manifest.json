@@ -1,0 +1,615 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "framesPerAnimation": 4,
+  "animations": [
+    "idle",
+    "walking",
+    "running",
+    "sprinting",
+    "jumping",
+    "landing",
+    "shooting",
+    "passing",
+    "dribbling",
+    "tackling",
+    "defending",
+    "turning",
+    "celebrating",
+    "falling",
+    "special"
+  ],
+  "characters": [
+    "Isagi",
+    "Rin",
+    "Bachira",
+    "Nagi",
+    "Barou",
+    "Shidou",
+    "Sae",
+    "Chigiri",
+    "Kaiser",
+    "Reo",
+    "Hiori",
+    "Karasu",
+    "Kunigami",
+    "Gagamaru",
+    "Yukimiya",
+    "Loki",
+    "Aiku",
+    "Ness",
+    "Lorenzo",
+    "Noel Noa",
+    "Julian Loki",
+    "Alexis Ness",
+    "Don Lorenzo"
+  ],
+  "countryPlayers": {
+    "JPN": [
+      "npc-jpn-1",
+      "npc-jpn-2",
+      "npc-jpn-3",
+      "npc-jpn-4",
+      "npc-jpn-5",
+      "npc-jpn-6",
+      "npc-jpn-7",
+      "npc-jpn-8",
+      "npc-jpn-9",
+      "npc-jpn-10",
+      "npc-jpn-11"
+    ],
+    "ARG": [
+      "npc-arg-1",
+      "npc-arg-2",
+      "npc-arg-3",
+      "npc-arg-4",
+      "npc-arg-5",
+      "npc-arg-6",
+      "npc-arg-7",
+      "npc-arg-8",
+      "npc-arg-9",
+      "npc-arg-10",
+      "npc-arg-11"
+    ],
+    "BRA": [
+      "npc-bra-1",
+      "npc-bra-2",
+      "npc-bra-3",
+      "npc-bra-4",
+      "npc-bra-5",
+      "npc-bra-6",
+      "npc-bra-7",
+      "npc-bra-8",
+      "npc-bra-9",
+      "npc-bra-10",
+      "npc-bra-11"
+    ],
+    "FRA": [
+      "npc-fra-1",
+      "npc-fra-2",
+      "npc-fra-3",
+      "npc-fra-4",
+      "npc-fra-5",
+      "npc-fra-6",
+      "npc-fra-7",
+      "npc-fra-8",
+      "npc-fra-9",
+      "npc-fra-10",
+      "npc-fra-11"
+    ],
+    "GER": [
+      "npc-ger-1",
+      "npc-ger-2",
+      "npc-ger-3",
+      "npc-ger-4",
+      "npc-ger-5",
+      "npc-ger-6",
+      "npc-ger-7",
+      "npc-ger-8",
+      "npc-ger-9",
+      "npc-ger-10",
+      "npc-ger-11"
+    ],
+    "ENG": [
+      "npc-eng-1",
+      "npc-eng-2",
+      "npc-eng-3",
+      "npc-eng-4",
+      "npc-eng-5",
+      "npc-eng-6",
+      "npc-eng-7",
+      "npc-eng-8",
+      "npc-eng-9",
+      "npc-eng-10",
+      "npc-eng-11"
+    ],
+    "ESP": [
+      "npc-esp-1",
+      "npc-esp-2",
+      "npc-esp-3",
+      "npc-esp-4",
+      "npc-esp-5",
+      "npc-esp-6",
+      "npc-esp-7",
+      "npc-esp-8",
+      "npc-esp-9",
+      "npc-esp-10",
+      "npc-esp-11"
+    ],
+    "ITA": [
+      "npc-ita-1",
+      "npc-ita-2",
+      "npc-ita-3",
+      "npc-ita-4",
+      "npc-ita-5",
+      "npc-ita-6",
+      "npc-ita-7",
+      "npc-ita-8",
+      "npc-ita-9",
+      "npc-ita-10",
+      "npc-ita-11"
+    ]
+  },
+  "atlasIndex": {
+    "isagi": {
+      "group": "cast-1",
+      "id": 0
+    },
+    "rin": {
+      "group": "cast-1",
+      "id": 1
+    },
+    "bachira": {
+      "group": "cast-1",
+      "id": 2
+    },
+    "nagi": {
+      "group": "cast-1",
+      "id": 3
+    },
+    "barou": {
+      "group": "cast-1",
+      "id": 4
+    },
+    "shidou": {
+      "group": "cast-1",
+      "id": 5
+    },
+    "sae": {
+      "group": "cast-2",
+      "id": 0
+    },
+    "chigiri": {
+      "group": "cast-2",
+      "id": 1
+    },
+    "kaiser": {
+      "group": "cast-2",
+      "id": 2
+    },
+    "reo": {
+      "group": "cast-2",
+      "id": 3
+    },
+    "hiori": {
+      "group": "cast-2",
+      "id": 4
+    },
+    "karasu": {
+      "group": "cast-2",
+      "id": 5
+    },
+    "kunigami": {
+      "group": "cast-3",
+      "id": 0
+    },
+    "gagamaru": {
+      "group": "cast-3",
+      "id": 1
+    },
+    "yukimiya": {
+      "group": "cast-3",
+      "id": 2
+    },
+    "loki": {
+      "group": "cast-3",
+      "id": 3
+    },
+    "aiku": {
+      "group": "cast-3",
+      "id": 4
+    },
+    "ness": {
+      "group": "cast-3",
+      "id": 5
+    },
+    "lorenzo": {
+      "group": "cast-4",
+      "id": 0
+    },
+    "noel-noa": {
+      "group": "cast-4",
+      "id": 1
+    },
+    "julian-loki": {
+      "group": "cast-4",
+      "id": 2
+    },
+    "alexis-ness": {
+      "group": "cast-4",
+      "id": 3
+    },
+    "don-lorenzo": {
+      "group": "cast-4",
+      "id": 4
+    },
+    "npc-jpn-1": {
+      "group": "npc-jpn",
+      "id": 0
+    },
+    "npc-jpn-2": {
+      "group": "npc-jpn",
+      "id": 1
+    },
+    "npc-jpn-3": {
+      "group": "npc-jpn",
+      "id": 2
+    },
+    "npc-jpn-4": {
+      "group": "npc-jpn",
+      "id": 3
+    },
+    "npc-jpn-5": {
+      "group": "npc-jpn",
+      "id": 4
+    },
+    "npc-jpn-6": {
+      "group": "npc-jpn",
+      "id": 5
+    },
+    "npc-jpn-7": {
+      "group": "npc-jpn",
+      "id": 6
+    },
+    "npc-jpn-8": {
+      "group": "npc-jpn",
+      "id": 7
+    },
+    "npc-jpn-9": {
+      "group": "npc-jpn",
+      "id": 8
+    },
+    "npc-jpn-10": {
+      "group": "npc-jpn",
+      "id": 9
+    },
+    "npc-jpn-11": {
+      "group": "npc-jpn",
+      "id": 10
+    },
+    "npc-arg-1": {
+      "group": "npc-arg",
+      "id": 0
+    },
+    "npc-arg-2": {
+      "group": "npc-arg",
+      "id": 1
+    },
+    "npc-arg-3": {
+      "group": "npc-arg",
+      "id": 2
+    },
+    "npc-arg-4": {
+      "group": "npc-arg",
+      "id": 3
+    },
+    "npc-arg-5": {
+      "group": "npc-arg",
+      "id": 4
+    },
+    "npc-arg-6": {
+      "group": "npc-arg",
+      "id": 5
+    },
+    "npc-arg-7": {
+      "group": "npc-arg",
+      "id": 6
+    },
+    "npc-arg-8": {
+      "group": "npc-arg",
+      "id": 7
+    },
+    "npc-arg-9": {
+      "group": "npc-arg",
+      "id": 8
+    },
+    "npc-arg-10": {
+      "group": "npc-arg",
+      "id": 9
+    },
+    "npc-arg-11": {
+      "group": "npc-arg",
+      "id": 10
+    },
+    "npc-bra-1": {
+      "group": "npc-bra",
+      "id": 0
+    },
+    "npc-bra-2": {
+      "group": "npc-bra",
+      "id": 1
+    },
+    "npc-bra-3": {
+      "group": "npc-bra",
+      "id": 2
+    },
+    "npc-bra-4": {
+      "group": "npc-bra",
+      "id": 3
+    },
+    "npc-bra-5": {
+      "group": "npc-bra",
+      "id": 4
+    },
+    "npc-bra-6": {
+      "group": "npc-bra",
+      "id": 5
+    },
+    "npc-bra-7": {
+      "group": "npc-bra",
+      "id": 6
+    },
+    "npc-bra-8": {
+      "group": "npc-bra",
+      "id": 7
+    },
+    "npc-bra-9": {
+      "group": "npc-bra",
+      "id": 8
+    },
+    "npc-bra-10": {
+      "group": "npc-bra",
+      "id": 9
+    },
+    "npc-bra-11": {
+      "group": "npc-bra",
+      "id": 10
+    },
+    "npc-fra-1": {
+      "group": "npc-fra",
+      "id": 0
+    },
+    "npc-fra-2": {
+      "group": "npc-fra",
+      "id": 1
+    },
+    "npc-fra-3": {
+      "group": "npc-fra",
+      "id": 2
+    },
+    "npc-fra-4": {
+      "group": "npc-fra",
+      "id": 3
+    },
+    "npc-fra-5": {
+      "group": "npc-fra",
+      "id": 4
+    },
+    "npc-fra-6": {
+      "group": "npc-fra",
+      "id": 5
+    },
+    "npc-fra-7": {
+      "group": "npc-fra",
+      "id": 6
+    },
+    "npc-fra-8": {
+      "group": "npc-fra",
+      "id": 7
+    },
+    "npc-fra-9": {
+      "group": "npc-fra",
+      "id": 8
+    },
+    "npc-fra-10": {
+      "group": "npc-fra",
+      "id": 9
+    },
+    "npc-fra-11": {
+      "group": "npc-fra",
+      "id": 10
+    },
+    "npc-ger-1": {
+      "group": "npc-ger",
+      "id": 0
+    },
+    "npc-ger-2": {
+      "group": "npc-ger",
+      "id": 1
+    },
+    "npc-ger-3": {
+      "group": "npc-ger",
+      "id": 2
+    },
+    "npc-ger-4": {
+      "group": "npc-ger",
+      "id": 3
+    },
+    "npc-ger-5": {
+      "group": "npc-ger",
+      "id": 4
+    },
+    "npc-ger-6": {
+      "group": "npc-ger",
+      "id": 5
+    },
+    "npc-ger-7": {
+      "group": "npc-ger",
+      "id": 6
+    },
+    "npc-ger-8": {
+      "group": "npc-ger",
+      "id": 7
+    },
+    "npc-ger-9": {
+      "group": "npc-ger",
+      "id": 8
+    },
+    "npc-ger-10": {
+      "group": "npc-ger",
+      "id": 9
+    },
+    "npc-ger-11": {
+      "group": "npc-ger",
+      "id": 10
+    },
+    "npc-eng-1": {
+      "group": "npc-eng",
+      "id": 0
+    },
+    "npc-eng-2": {
+      "group": "npc-eng",
+      "id": 1
+    },
+    "npc-eng-3": {
+      "group": "npc-eng",
+      "id": 2
+    },
+    "npc-eng-4": {
+      "group": "npc-eng",
+      "id": 3
+    },
+    "npc-eng-5": {
+      "group": "npc-eng",
+      "id": 4
+    },
+    "npc-eng-6": {
+      "group": "npc-eng",
+      "id": 5
+    },
+    "npc-eng-7": {
+      "group": "npc-eng",
+      "id": 6
+    },
+    "npc-eng-8": {
+      "group": "npc-eng",
+      "id": 7
+    },
+    "npc-eng-9": {
+      "group": "npc-eng",
+      "id": 8
+    },
+    "npc-eng-10": {
+      "group": "npc-eng",
+      "id": 9
+    },
+    "npc-eng-11": {
+      "group": "npc-eng",
+      "id": 10
+    },
+    "npc-esp-1": {
+      "group": "npc-esp",
+      "id": 0
+    },
+    "npc-esp-2": {
+      "group": "npc-esp",
+      "id": 1
+    },
+    "npc-esp-3": {
+      "group": "npc-esp",
+      "id": 2
+    },
+    "npc-esp-4": {
+      "group": "npc-esp",
+      "id": 3
+    },
+    "npc-esp-5": {
+      "group": "npc-esp",
+      "id": 4
+    },
+    "npc-esp-6": {
+      "group": "npc-esp",
+      "id": 5
+    },
+    "npc-esp-7": {
+      "group": "npc-esp",
+      "id": 6
+    },
+    "npc-esp-8": {
+      "group": "npc-esp",
+      "id": 7
+    },
+    "npc-esp-9": {
+      "group": "npc-esp",
+      "id": 8
+    },
+    "npc-esp-10": {
+      "group": "npc-esp",
+      "id": 9
+    },
+    "npc-esp-11": {
+      "group": "npc-esp",
+      "id": 10
+    },
+    "npc-ita-1": {
+      "group": "npc-ita",
+      "id": 0
+    },
+    "npc-ita-2": {
+      "group": "npc-ita",
+      "id": 1
+    },
+    "npc-ita-3": {
+      "group": "npc-ita",
+      "id": 2
+    },
+    "npc-ita-4": {
+      "group": "npc-ita",
+      "id": 3
+    },
+    "npc-ita-5": {
+      "group": "npc-ita",
+      "id": 4
+    },
+    "npc-ita-6": {
+      "group": "npc-ita",
+      "id": 5
+    },
+    "npc-ita-7": {
+      "group": "npc-ita",
+      "id": 6
+    },
+    "npc-ita-8": {
+      "group": "npc-ita",
+      "id": 7
+    },
+    "npc-ita-9": {
+      "group": "npc-ita",
+      "id": 8
+    },
+    "npc-ita-10": {
+      "group": "npc-ita",
+      "id": 9
+    },
+    "npc-ita-11": {
+      "group": "npc-ita",
+      "id": 10
+    }
+  },
+  "atlasGroups": [
+    "cast-1",
+    "cast-2",
+    "cast-3",
+    "cast-4",
+    "npc-jpn",
+    "npc-arg",
+    "npc-bra",
+    "npc-fra",
+    "npc-ger",
+    "npc-eng",
+    "npc-esp",
+    "npc-ita"
+  ],
+  "totalFrames": 6660,
+  "atlasFramesPerSheet": 60
+}
