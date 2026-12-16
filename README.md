@@ -19,9 +19,9 @@ Abrí `index.html` con conexión a internet (Phaser 3 se carga desde jsDelivr) o
 
 ## Estado real de desarrollo
 
-Funciona: partido arcade 11 contra 11 con movimiento, posesión, pase apuntado, efecto de balón, tiro, sprint con resistencia, regate, robo, Flow/cámara lenta, rivales con movimiento y ataques básicos, reloj, marcador, final de partido, resultados, tabla, plantilla, registro básico de ofertas y de países para ojeo, y guardado local. Los fichajes todavía no se aplican a la plantilla y el ojeo no genera futbolistas.
+Funciona: partido arcade 11 contra 11 con posesión inicial, desplazamiento de la pelota con elevación y rebote, pase dirigido a compañero, efecto curvo, tiros sólo con posesión, sprint y resistencia, regate, robo, Flow, arqueros que defienden su arco e intentan atajar, ataques básicos de la IA, cronómetro acelerado de 90 minutos, goles y resultados. La campaña tiene tres rivales de fase de grupos en orden y arranca otra temporada al concluir la tercera fecha. La plantilla, la alineación, suplentes, cambios en vivo, seis formaciones, presupuesto y progreso se guardan localmente. Los fichajes agregan al jugador al banco; el ojeo crea prospectos locales sencillos.
 
-En desarrollo / aún no implementado: sustituciones durante el partido; selección manual exacta de receptor; reglas completas de fútbol (saques, fueras, faltas, prórroga); torneos completos y eliminatorias; negociación/contratos; IA táctica profunda; animaciones y sprites ilustrados; compatibilidad offline/PWA. El mercado y el ojeo actuales son sistemas básicos, no simulaciones completas.
+Aún no implementado: reglas completas (saques, fueras, faltas, penales y prórroga), fases eliminatorias, una IA táctica profunda, simulación detallada de contratos o negociaciones, animaciones/sprites ilustrados y compatibilidad offline/PWA. La física de la pelota y los arqueros son aproximaciones arcade, no una simulación física profesional. La tabla del centro todavía es una vista resumida y no un registro estadístico completo de todos los rivales.
 
 ## Desarrollo
 
