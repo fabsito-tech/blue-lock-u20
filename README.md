@@ -29,6 +29,8 @@ Todavía faltan reglas completas de fútbol (saques, faltas, fuera de juego, pen
 No hay build local. `src/main.js` contiene la lógica; `tools/generate_sprites.py` regenera sprites y atlas. Para Pages: Settings → Pages → Deploy from branch → `main` / raíz. Recomendado revisar en navegador móvil en horizontal.
 
 ## Gestión de temporada
-El centro muestra tabla para ocho selecciones, calendario a siete jornadas y equipo. Japón disputa sus encuentros; los demás partidos se simulan y se guardan por jornada. Los valores del rival reflejan la IA genérica actual (70), no plantillas individuales completas. Los resultados del antiguo grupo se archivan en el guardado cuando se migra a la liga para evitar mezclar calendarios. Al concluir las siete jornadas se conserva la tabla hasta iniciar otra temporada. La tienda todavía no está implementada.
+El centro muestra tabla para ocho selecciones, calendario a siete jornadas y equipo. Japón disputa sus encuentros; los demás partidos se simulan y se guardan por jornada. Los valores del rival reflejan la IA genérica actual (70), no plantillas individuales completas. Los resultados del antiguo grupo se archivan en el guardado cuando se migra a la liga para evitar mezclar calendarios. Al concluir las siete jornadas se conserva la tabla hasta iniciar otra temporada. La tienda permite comprar y equipar tres objetos cosméticos con monedas del juego: uniforme, balón y cancha. No tiene pagos reales.
 
 Pruebas locales de lógica: calendario de 28 cruces únicos, mercado y registro de una jornada; falta probar un partido entero en dispositivo físico.
+
+Los goles se confirman al terminar el partido; abandonar un partido no registra esos goles. El apuntado usa la dirección del arrastre sobre los botones y acepta un toque corto en la dirección del jugador. La tienda y el sistema de partidos siguen siendo arcade y no cubren todas las reglas de fútbol.
